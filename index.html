@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kashif | CS Student, Developer & Educator</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#4F46E5',
+                        secondary: '#0EA5E9',
+                        whatsapp: '#25D366',
+                        whatsappDark: '#128C7E',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-indigo-500 selection:text-white">
+
+    <!-- Navigation Bar -->
+    <nav class="fixed w-full bg-white/80 backdrop-blur-md border-b border-slate-200 z-50 transition-all">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center space-x-2">
+                    <div class="w-9 h-9 bg-gradient-to-tr from-indigo-600 to-sky-500 rounded-xl flex items-center justify-center text-white font-bold text-lg shadow-md">
+                        K
+                    </div>
+                    <span class="font-bold text-xl tracking-tight text-slate-900">Kashif<span class="text-indigo-600">.</span></span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-sm font-medium text-slate-600 hover:text-indigo-600 transition">About</a>
+                    <a href="#skills" class="text-sm font-medium text-slate-600 hover:text-indigo-600 transition">Skills & Services</a>
+                    <a href="#projects" class="text-sm font-medium text-slate-600 hover:text-indigo-600 transition">Work</a>
+                    <a href="#contact" class="px-4 py-2 rounded-xl bg-whatsapp hover:bg-whatsappDark text-white text-sm font-semibold shadow-sm hover:shadow transition flex items-center gap-2">
+                        <i class="fab fa-whatsapp text-base"></i> Hire Me
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="p-2 rounded-lg text-slate-600 hover:text-indigo-600 hover:bg-slate-100 focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-4 space-y-2 shadow-lg">
+            <a href="#about" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-indigo-50 hover:text-indigo-600">About</a>
+            <a href="#skills" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-indigo-50 hover:text-indigo-600">Skills & Services</a>
+            <a href="#projects" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-indigo-50 hover:text-indigo-600">Work</a>
+            <a href="#contact" class="block px-3 py-2 rounded-lg text-base font-medium bg-whatsapp text-white text-center mt-2">
+                <i class="fab fa-whatsapp mr-1"></i> Direct WhatsApp
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-28 pb-16 md:pt-36 md:pb-24 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <!-- Left Content -->
+            <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-xs sm:text-sm font-semibold">
+                    <span class="w-2 h-2 rounded-full bg-indigo-600 animate-pulse"></span>
+                    BS Computer Science • 3rd Semester Student
+                </div>
+                
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight leading-tight">
+                    Hi, I'm <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-sky-500">Kashif</span>.<br>
+                    Developer, Tutor & Digital Specialist.
+                </h1>
+                
+                <p class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                    Bridging technology and education. I build clean <strong class="text-slate-800">Python & Web solutions</strong>, provide fast & accurate <strong class="text-slate-800">MS Office & Exam Paper Typing</strong>, and teach <strong class="text-slate-800">Mathematics & Science</strong> with clarity.
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                    <a href="#contact" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-whatsapp hover:bg-whatsappDark text-white font-semibold shadow-lg shadow-green-500/20 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2.5">
+                        <i class="fab fa-whatsapp text-xl"></i>
+                        <span>Message on WhatsApp</span>
+                    </a>
+                    <a href="#skills" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-white hover:bg-slate-100 text-slate-800 font-semibold border border-slate-200 shadow-sm transition flex items-center justify-center gap-2">
+                        <span>Explore Services</span>
+                        <i class="fas fa-arrow-down text-sm text-slate-400"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Visual Card -->
+            <div class="lg:col-span-5 flex justify-center">
+                <div class="relative w-full max-w-sm">
+                    <!-- Decorative Background Blob -->
+                    <div class="absolute -inset-2 bg-gradient-to-r from-indigo-500 to-sky-400 rounded-3xl blur-xl opacity-25"></div>
+                    
+                    <div class="relative bg-white rounded-3xl p-6 sm:p-8 border border-slate-100 shadow-xl space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <img src="https://placehold.co/150x150/4f46e5/ffffff?text=Kashif" alt="Kashif Profile" class="w-20 h-20 rounded-2xl object-cover shadow-md border-2 border-indigo-100">
+                            <div>
+                                <h3 class="text-xl font-bold text-slate-900">Kashif</h3>
+                                <p class="text-sm text-indigo-600 font-medium">CS Undergrad (3rd Sem)</p>
+                                <div class="flex items-center gap-1.5 mt-1 text-xs text-emerald-600 font-medium">
+                                    <span class="w-2 h-2 rounded-full bg-emerald-500"></span> Available for Freelance & Tuition
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="border-t border-slate-100 pt-4 space-y-3">
+                            <div class="flex justify-between text-sm">
+                                <span class="text-slate-500">Core Tech:</span>
+                                <span class="font-semibold text-slate-800">Python & Web Dev</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-slate-500">Documentation:</span>
+                                <span class="font-semibold text-slate-800">MS Office & Paper Typing</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-slate-500">Academics:</span>
+                                <span class="font-semibold text-slate-800">Maths & Science Tutor</span>
+                            </div>
+                        </div>
+
+                        <div class="pt-2">
+                            <a href="#contact" class="block w-full py-3 rounded-xl bg-slate-900 hover:bg-indigo-600 text-white text-center text-sm font-semibold transition">
+                                Start a Direct Chat →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white border-y border-slate-200/70 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center space-y-6">
+            <h2 class="text-sm font-bold uppercase tracking-wider text-indigo-600">About Me</h2>
+            <h3 class="text-3xl sm:text-4xl font-bold text-slate-900">Dedicated Learner, Problem Solver & Educator</h3>
+            <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+                I am currently pursuing my Bachelor's in <strong>Computer Science (3rd Semester)</strong>. Alongside my university studies in programming, data structures, and software development, I help students master <strong>Mathematics and Science</strong>, and assist schools, academies, and businesses with <strong>professional document formatting, exam paper typing, and Python automation</strong>.
+            </p>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4">
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                    <div class="text-2xl font-extrabold text-indigo-600">3rd</div>
+                    <div class="text-xs sm:text-sm text-slate-500 font-medium mt-1">CS Semester</div>
+                </div>
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                    <div class="text-2xl font-extrabold text-sky-600">100%</div>
+                    <div class="text-xs sm:text-sm text-slate-500 font-medium mt-1">Typing Accuracy</div>
+                </div>
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                    <div class="text-2xl font-extrabold text-emerald-600">Python</div>
+                    <div class="text-xs sm:text-sm text-slate-500 font-medium mt-1">& Web Dev</div>
+                </div>
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                    <div class="text-2xl font-extrabold text-amber-600">1-on-1</div>
+                    <div class="text-xs sm:text-sm text-slate-500 font-medium mt-1">Maths & Science</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Services Section -->
+    <section id="skills" class="py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+            <h2 class="text-sm font-bold uppercase tracking-wider text-indigo-600">What I Do</h2>
+            <h3 class="text-3xl sm:text-4xl font-bold text-slate-900">My Core Skills & Services</h3>
+            <p class="text-slate-600">Click any service below to pre-fill a direct WhatsApp message for that specific task.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Skill 1: Python Programming -->
+            <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center text-2xl mb-5">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-2">Python Programming</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Custom Python scripts, logic building, university-level assignments, console applications, and task automation using clean, well-commented code.
+                    </p>
+                </div>
+                <button onclick="selectService('Python Development / Scripting')" class="w-full py-2.5 px-4 rounded-xl bg-slate-50 hover:bg-indigo-50 text-indigo-600 font-semibold text-sm transition flex items-center justify-center gap-2 border border-slate-200/60">
+                    <span>Inquire via WhatsApp</span> <i class="fas fa-arrow-right text-xs"></i>
+                </button>
+            </div>
+
+            <!-- Skill 2: Web Development -->
+            <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center text-2xl mb-5">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-2">Web Development</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Modern, responsive websites using HTML5, CSS3, Tailwind CSS, and JavaScript. Personal portfolios, landing pages, and small business websites.
+                    </p>
+                </div>
+                <button onclick="selectService('Web Development Project')" class="w-full py-2.5 px-4 rounded-xl bg-slate-50 hover:bg-sky-50 text-sky-600 font-semibold text-sm transition flex items-center justify-center gap-2 border border-slate-200/60">
+                    <span>Inquire via WhatsApp</span> <i class="fas fa-arrow-right text-xs"></i>
+                </button>
+            </div>
+
+            <!-- Skill 3: Exam & Academic Paper Typing -->
+            <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center text-2xl mb-5">
+                        <i class="fas fa-keyboard"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-2">Paper & Equation Typing</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Fast, error-free typing for school/college exam papers, MCQs, mathematical equations, science diagrams, and handwritten notes into clean digital files.
+                    </p>
+                </div>
+                <button onclick="selectService('Exam / Academic Paper Typing')" class="w-full py-2.5 px-4 rounded-xl bg-slate-50 hover:bg-amber-50 text-amber-700 font-semibold text-sm transition flex items-center justify-center gap-2 border border-slate-200/60">
+                    <span>Inquire via WhatsApp</span> <i class="fas fa-arrow-right text-xs"></i>
+                </button>
+            </div>
+
+            <!-- Skill 4: MS Office Suite -->
+            <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center text-2xl mb-5">
+                        <i class="fas fa-file-word"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-2">MS Office Specialist</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Professional formatting in MS Word, data entry & formulas in MS Excel, and engaging academic or business presentations in MS PowerPoint.
+                    </p>
+                </div>
+                <button onclick="selectService('MS Office (Word / Excel / PowerPoint) Work')" class="w-full py-2.5 px-4 rounded-xl bg-slate-50 hover:bg-blue-50 text-blue-600 font-semibold text-sm transition flex items-center justify-center gap-2 border border-slate-200/60">
+                    <span>Inquire via WhatsApp</span> <i class="fas fa-arrow-right text-xs"></i>
+                </button>
+            </div>
+
+            <!-- Skill 5: Mathematics Tutoring -->
+            <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-2xl mb-5">
+                        <i class="fas fa-square-root-alt"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-2">Mathematics Teaching</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Concept-based Maths tutoring for school and college students. Making algebra, geometry, trigonometry, and calculus easy to understand.
+                    </p>
+                </div>
+                <button onclick="selectService('Mathematics Tuition')" class="w-full py-2.5 px-4 rounded-xl bg-slate-50 hover:bg-emerald-50 text-emerald-700 font-semibold text-sm transition flex items-center justify-center gap-2 border border-slate-200/60">
+                    <span>Inquire via WhatsApp</span> <i class="fas fa-arrow-right text-xs"></i>
+                </button>
+            </div>
+
+            <!-- Skill 6: Science Tutoring -->
+            <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center text-2xl mb-5">
+                        <i class="fas fa-atom"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-2">Science & CS Teaching</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Clear, practical teaching for Physics, General Science, and Computer Science fundamentals to help students excel in their exams.
+                    </p>
+                </div>
+                <button onclick="selectService('Science / Computer Science Tuition')" class="w-full py-2.5 px-4 rounded-xl bg-slate-50 hover:bg-purple-50 text-purple-700 font-semibold text-sm transition flex items-center justify-center gap-2 border border-slate-200/60">
+                    <span>Inquire via WhatsApp</span> <i class="fas fa-arrow-right text-xs"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio / Sample Work Section -->
+    <section id="projects" class="py-16 bg-slate-100/70 border-t border-slate-200/80 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+                <h2 class="text-sm font-bold uppercase tracking-wider text-indigo-600">Portfolio Highlights</h2>
+                <h3 class="text-3xl font-bold text-slate-900">Recent Academic & Dev Work</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
+                    <div class="h-40 bg-gradient-to-br from-indigo-600 to-blue-500 flex items-center justify-center text-white">
+                        <i class="fas fa-terminal text-5xl opacity-80"></i>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-semibold px-2.5 py-1 rounded-md bg-indigo-50 text-indigo-600">Python</span>
+                        <h4 class="text-lg font-bold text-slate-900 mt-3">Student Grade & Attendance CLI</h4>
+                        <p class="text-sm text-slate-600 mt-2">A Python-based management tool developed during my CS coursework to automate student marks calculation and report generation.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
+                    <div class="h-40 bg-gradient-to-br from-amber-500 to-orange-500 flex items-center justify-center text-white">
+                        <i class="fas fa-file-alt text-5xl opacity-80"></i>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-semibold px-2.5 py-1 rounded-md bg-amber-50 text-amber-700">MS Office & Typing</span>
+                        <h4 class="text-lg font-bold text-slate-900 mt-3">Board-Pattern Exam Papers</h4>
+                        <p class="text-sm text-slate-600 mt-2">Formatted complete Mathematics & Physics test series with complex equations, neat tables, and print-ready layouts.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
+                    <div class="h-40 bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white">
+                        <i class="fas fa-chalkboard-teacher text-5xl opacity-80"></i>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-semibold px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-700">Education</span>
+                        <h4 class="text-lg font-bold text-slate-900 mt-3">Matric & Inter Maths/Science Notes</h4>
+                        <p class="text-sm text-slate-600 mt-2">Created simplified study guides and problem-solving worksheets helping students boost their test scores.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Direct WhatsApp Client Message Section -->
+    <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
+        <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+            
+            <!-- Left Info Panel -->
+            <div class="lg:col-span-5 bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 text-white p-8 sm:p-10 flex flex-col justify-between">
+                <div class="space-y-4">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-green-400 text-xs font-semibold">
+                        <i class="fab fa-whatsapp"></i> Instant WhatsApp Connect
+                    </div>
+                    <h3 class="text-2xl sm:text-3xl font-bold leading-snug">Let's Work Together!</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Need a Python script, website, typed exam paper, MS Office document, or Maths/Science tuition? Fill out the quick form and send your message directly to my WhatsApp.
+                    </p>
+                </div>
+
+                <div class="space-y-4 my-8 text-sm">
+                    <div class="flex items-center gap-3 text-slate-300">
+                        <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center text-green-400">
+                            <i class="fab fa-whatsapp text-lg"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-400">WhatsApp Direct</p>
+                            <p class="font-semibold text-white" id="display-phone">+92 300 0000000</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3 text-slate-300">
+                        <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center text-indigo-400">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-400">Education</p>
+                            <p class="font-semibold text-white">BSCS (3rd Semester)</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3 text-slate-300">
+                        <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center text-sky-400">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-400">Response Time</p>
+                            <p class="font-semibold text-white">Usually within 1 hour</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Owner Setup Helper (Allows Kashif to easily update his own WhatsApp number) -->
+                <div class="pt-4 border-t border-white/10">
+                    <button type="button" onclick="toggleNumberConfig()" class="text-xs text-slate-400 hover:text-white underline flex items-center gap-1.5">
+                        <i class="fas fa-cog"></i> Set Your WhatsApp Number (Owner)
+                    </button>
+                    <div id="number-config-box" class="hidden mt-3 space-y-2">
+                        <label class="block text-xs text-slate-300">Enter your WhatsApp number with country code (no + or spaces, e.g. 923001234567):</label>
+                        <div class="flex gap-2">
+                            <input type="text" id="owner-whatsapp-input" placeholder="923001234567" class="w-full px-3 py-1.5 rounded-lg bg-white/10 border border-white/20 text-white text-xs focus:outline-none focus:border-green-400">
+                            <button type="button" onclick="saveOwnerNumber()" class="px-3 py-1.5 rounded-lg bg-whatsapp text-white text-xs font-semibold hover:bg-whatsappDark">Save</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Interactive WhatsApp Form -->
+            <div class="lg:col-span-7 p-8 sm:p-10">
+                <h4 class="text-xl font-bold text-slate-900 mb-1">Send Direct WhatsApp Text</h4>
+                <p class="text-sm text-slate-500 mb-6">Your message will open directly in WhatsApp ready to send.</p>
+
+                <!-- Notification Box (Replaces alert()) -->
+                <div id="status-banner" class="hidden mb-5 p-3.5 rounded-xl text-sm font-medium flex items-center gap-2.5"></div>
+
+                <form id="whatsapp-form" class="space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label for="client-name" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 mb-1.5">Your Name *</label>
+                            <input type="text" id="client-name" required placeholder="e.g. Ali Ahmed" 
+                                class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:bg-white transition">
+                        </div>
+
+                        <div>
+                            <label for="service-type" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 mb-1.5">Service Needed *</label>
+                            <select id="service-type" 
+                                class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:bg-white transition">
+                                <option value="Python Development / Scripting">Python Development / Scripting</option>
+                                <option value="Web Development Project">Web Development Project</option>
+                                <option value="Exam / Academic Paper Typing">Exam / Academic Paper Typing</option>
+                                <option value="MS Office (Word / Excel / PowerPoint) Work">MS Office (Word / Excel / PPT)</option>
+                                <option value="Mathematics Tuition">Mathematics Tuition</option>
+                                <option value="Science / Computer Science Tuition">Science / CS Tuition</option>
+                                <option value="Other Inquiry">Other Inquiry</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="client-message" class="block text-xs font-semibold uppercase tracking-wide text-slate-600 mb-1.5">Project or Tuition Details *</label>
+                        <textarea id="client-message" rows="4" required placeholder="Write your requirements here (e.g., class grade, number of pages to type, or Python/Web project details)..." 
+                            class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:bg-white transition"></textarea>
+                    </div>
+
+                    <button type="submit" 
+                        class="w-full py-4 px-6 rounded-xl bg-whatsapp hover:bg-whatsappDark text-white font-bold text-base shadow-lg shadow-green-500/25 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-3 cursor-pointer">
+                        <i class="fab fa-whatsapp text-2xl"></i>
+                        <span>Send Text Directly on WhatsApp</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Quick WhatsApp Button -->
+    <a href="#contact" title="Chat on WhatsApp" 
+       class="fixed bottom-6 right-6 w-14 h-14 rounded-full bg-whatsapp hover:bg-whatsappDark text-white shadow-xl shadow-green-600/30 flex items-center justify-center text-3xl transition transform hover:scale-110 z-40">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-8 px-4 text-center text-sm border-t border-slate-800">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+            <p class="font-medium text-slate-300">© <span id="year"></span> Kashif — CS Student, Developer & Tutor.</p>
+            <p class="text-xs text-slate-500">Built with HTML, Tailwind CSS & JavaScript</p>
+        </div>
+    </footer>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        // Set current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Default WhatsApp number (Replace '923000000000' with your actual WhatsApp number in international format without '+')
+        let kashifWhatsAppNumber = localStorage.getItem('kashif_wa_number') || '923000000000';
+
+        // Update displayed phone number in UI
+        function updatePhoneDisplay() {
+            const displayEl = document.getElementById('display-phone');
+            if (kashifWhatsAppNumber === '923000000000') {
+                displayEl.textContent = '+92 300 0000000 (Click below to set)';
+            } else {
+                displayEl.textContent = '+' + kashifWhatsAppNumber;
+            }
+        }
+        updatePhoneDisplay();
+
+        // Toggle Owner WhatsApp Configuration box
+        function toggleNumberConfig() {
+            const box = document.getElementById('number-config-box');
+            box.classList.toggle('hidden');
+            document.getElementById('owner-whatsapp-input').value = kashifWhatsAppNumber;
+        }
+
+        // Save Owner WhatsApp Number
+        function saveOwnerNumber() {
+            const input = document.getElementById('owner-whatsapp-input').value.replace(/[^0-9]/g, '');
+            if (input.length >= 10) {
+                kashifWhatsAppNumber = input;
+                localStorage.setItem('kashif_wa_number', input);
+                updatePhoneDisplay();
+                showBanner('WhatsApp number updated to +' + input + '!', 'success');
+                document.getElementById('number-config-box').classList.add('hidden');
+            } else {
+                showBanner('Please enter a valid number with country code (e.g., 923001234567).', 'error');
+            }
+        }
+
+        // Mobile Navigation Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Pre-select service when user clicks a skill card button
+        function selectService(serviceName) {
+            const selectEl = document.getElementById('service-type');
+            selectEl.value = serviceName;
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+            document.getElementById('client-name').focus();
+        }
+
+        // Custom Status Banner (replaces alert)
+        function showBanner(message, type) {
+            const banner = document.getElementById('status-banner');
+            banner.classList.remove('hidden', 'bg-red-50', 'text-red-700', 'border-red-200', 'bg-emerald-50', 'text-emerald-700', 'border-emerald-200');
+            if (type === 'error') {
+                banner.classList.add('bg-red-50', 'text-red-700', 'border', 'border-red-200');
+                banner.innerHTML = `<i class="fas fa-exclamation-circle"></i> <span>${message}</span>`;
+            } else {
+                banner.classList.add('bg-emerald-50', 'text-emerald-700', 'border', 'border-emerald-200');
+                banner.innerHTML = `<i class="fas fa-check-circle"></i> <span>${message}</span>`;
+            }
+        }
+
+        // Handle Direct WhatsApp Message Submission
+        document.getElementById('whatsapp-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const clientName = document.getElementById('client-name').value.trim();
+            const serviceType = document.getElementById('service-type').value;
+            const clientMessage = document.getElementById('client-message').value.trim();
+
+            if (!clientName || !clientMessage) {
+                showBanner('Please enter your name and message details.', 'error');
+                return;
+            }
+
+            // Format clean, structured message for WhatsApp
+            const formattedText = 
+`Hello Kashif! 👋
+My name is *${clientName}*.
+
+*Service Needed:* ${serviceType}
+*Details:* ${clientMessage}
+
+_(Sent via Kashif's Portfolio Website)_`;
+
+            const encodedText = encodeURIComponent(formattedText);
+            const whatsappURL = `https://wa.me/${kashifWhatsAppNumber}?text=${encodedText}`;
+
+            showBanner('Opening WhatsApp with your message...', 'success');
+
+            // Open WhatsApp Web or Mobile App in new tab
+            window.open(whatsappURL, '_blank', 'noopener,noreferrer');
+        });
+    </script>
+</body>
+</html>
